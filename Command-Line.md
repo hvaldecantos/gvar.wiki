@@ -5,5 +5,6 @@ $ gvar --list-shas
 ```
 It can be specified with a range:
 ```
-$ gvar --list-shas --rev-range=HEAD^^^..HEAD
+$ gvar --list-shas --rev-range=HEAD^^..HEAD
 ```
+Note: a revision can be HEAD, a branch, a SHA1, a tag. The first one is not included in the range.
