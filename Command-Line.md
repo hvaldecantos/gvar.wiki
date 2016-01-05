@@ -10,7 +10,13 @@ $ gvar --list-shas --rev-range=HEAD^^..HEAD
 Note: a revision can be HEAD, a branch, a SHA1, a tag. The first one is not included in the range.
 
 #### Show project age
-Print the amount of days between the first and last commit
+Print the amount of days between the first and last commit:
 ```
 $ gvar --project-inf
+```
+
+#### Extract commit messages
+Allows to extract all commit messages in a text file named `commit.msgs`
+```
+$ gvar --extract-msgs
 ```
